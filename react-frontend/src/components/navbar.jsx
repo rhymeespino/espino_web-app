@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from "react"
 import { Menu, X } from "lucide-react"
 
-export default function Navbar({ showBackHome = false, onBackHome, onOrderNow }) {
+export default function Navbar({ showBackHome = false, onOrderNow }) {
   const [isScrolled, setIsScrolled] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const menuButtonRef = useRef(null)

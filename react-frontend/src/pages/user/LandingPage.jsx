@@ -7,7 +7,7 @@ import Card from '../../components/card'
 import Navbar from '../../components/navbar'
 
 const LandingPage = () => {
-  const [activeFeature, setActiveFeature] = useState(0)
+const [_activeFeature, setActiveFeature] = useState(0)
 
   const handleExplore = () => {
     window.location.href = "/cars"
